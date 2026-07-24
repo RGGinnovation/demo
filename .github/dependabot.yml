@@ -1,15 +1,13 @@
----
 version: 2
 updates:
+  # Check for GitHub Actions updates every week
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
-  - package-ecosystem: npm
-    directory: "/javascript"
-    schedule:
-      interval: "weekly"
-  - package-ecosystem: bundler
-    directory: "/ruby"
+
+  # Check for npm updates every week (Change "npm" if your project uses python, pip, maven, etc.)
+  - package-ecosystem: "npm"
+    directory: "/"
     schedule:
       interval: "weekly"
